@@ -130,17 +130,27 @@ My research interests span low-level software exploitation, modern application s
 
 ## `./github_activity`
 
+
+## `./github_activity`
+
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=0xcyb3rgh0st&show_icons=true&hide_border=true&bg_color=050505&title_color=00FF9C&icon_color=00D9FF&text_color=C9D1D9&rank_icon=github" alt="GitHub statistics"/>
+<img width="49%"
+src="https://github-stats-extended.vercel.app/api?username=0xcyb3rgh0st&show_icons=true&hide_border=true&bg_color=050505&title_color=00FF9C&icon_color=00D9FF&text_color=C9D1D9&rank_icon=github"
+alt="GitHub Statistics"/>
 
-<img width="49%" src="https://streak-stats.demolab.com?user=0xcyb3rgh0st&hide_border=true&background=050505&ring=00FF9C&fire=00D9FF&currStreakLabel=00FF9C&sideLabels=C9D1D9&dates=777777&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="GitHub contribution streak"/>
+<img width="49%"
+src="https://streak-stats.demolab.com?user=0xcyb3rgh0st&hide_border=true&background=050505&ring=00FF9C&fire=00D9FF&currStreakLabel=00FF9C&sideLabels=C9D1D9&dates=777777&currStreakNum=FFFFFF&sideNums=FFFFFF"
+alt="GitHub Streak"/>
 
 <br/><br/>
 
-<img width="60%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=0xcyb3rgh0st&layout=compact&hide_border=true&bg_color=050505&title_color=00FF9C&text_color=C9D1D9" alt="Top programming languages"/>
+<img width="60%"
+src="https://github-stats-extended.vercel.app/api/top-langs/?username=0xcyb3rgh0st&layout=compact&hide_border=true&bg_color=050505&title_color=00FF9C&text_color=C9D1D9"
+alt="Top Programming Languages"/>
 
 </div>
+
 
 ## `./connect`
 
